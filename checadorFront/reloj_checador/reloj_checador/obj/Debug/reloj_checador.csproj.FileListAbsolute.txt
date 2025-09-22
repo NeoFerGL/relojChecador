@@ -1,0 +1,13 @@
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\bin\Debug\reloj_checador.exe.config
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\bin\Debug\reloj_checador.exe
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\bin\Debug\reloj_checador.pdb
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.csproj.AssemblyReference.cache
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.Form1.resources
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.Properties.Resources.resources
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.csproj.GenerateResource.cache
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.csproj.CoreCompileInputs.cache
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_ch.D72648DD.Up2Date
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.exe
+C:\Users\ferna\source\repos\checadorFront\reloj_checador\reloj_checador\obj\Debug\reloj_checador.pdb

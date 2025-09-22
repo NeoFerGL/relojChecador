@@ -1,0 +1,3 @@
+# Ignorar directorio de packages
+packages/
+.vs/
